@@ -15,7 +15,7 @@ module "caf" {
 }
 
 
-##Example 2: Custom Archetypes and Policy Overrides
+## Example 2: Custom Archetypes and Policy Overrides
 
 module "caf" {
   source  = "Azure/caf-enterprise-scale/azurerm"
