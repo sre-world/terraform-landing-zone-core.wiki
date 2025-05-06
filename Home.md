@@ -5,7 +5,7 @@ This Terraform module helps enterprise teams implement a standardized, secure, a
 ## 📚 What’s in the Wiki?
 
 - [User Guide](./User-Guide)
-- [Examples](./Examples)
+- [Examples](./Examples) (./Example2)
 - [Frequently Asked Questions](./Frequently-Asked-Questions)
 - [Troubleshooting](./Troubleshooting)
 - [Planned Breaking Changes](./Breaking-Changes)
